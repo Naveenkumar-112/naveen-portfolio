@@ -123,12 +123,14 @@ function Footer() {
                 <FaLinkedin />
               </a>
 
-              <a
-                href="mailto:rnknaveen032@gmail.com"
-                className="flex items-center justify-center w-12 h-12 text-gray-700 transition bg-gray-200 rounded-full dark:bg-slate-800 dark:text-white hover:bg-cyan-500 hover:text-white"
+              <Link
+                to="contact"
+                smooth
+                duration={700}
+                className="flex items-center justify-center w-12 h-12 text-gray-700 transition bg-gray-200 rounded-full cursor-pointer dark:bg-slate-800 dark:text-white hover:bg-cyan-500 hover:text-white"
               >
                 <FaEnvelope />
-              </a>
+              </Link>
 
             </div>
 
@@ -162,7 +164,7 @@ function Footer() {
           >
 
             <div
-              className="flex items-center justify-center text-white transition duration-300 rounded-full  w-14 h-14 bg-cyan-500 hover:bg-cyan-600 hover:-translate-y-2 hover:shadow-xl hover:shadow-cyan-500/40"
+              className="flex items-center justify-center text-white transition duration-300 rounded-full w-14 h-14 bg-cyan-500 hover:bg-cyan-600 hover:-translate-y-2 hover:shadow-xl hover:shadow-cyan-500/40"
             >
               <FaArrowUp size={22} />
             </div>

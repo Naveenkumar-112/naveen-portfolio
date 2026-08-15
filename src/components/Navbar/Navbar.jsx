@@ -6,7 +6,6 @@ import {
   FaMoon,
   FaBars,
   FaTimes,
-  FaDownload,
 } from "react-icons/fa";
 
 function Navbar() {
@@ -21,7 +20,6 @@ function Navbar() {
       <div className="flex items-center justify-between px-6 py-4 mx-auto max-w-7xl">
 
         {/* Logo */}
-
         <h1 className="text-3xl font-bold cursor-pointer text-cyan-400">
           Naveen<span className="text-white">.</span>
         </h1>
@@ -72,36 +70,28 @@ function Navbar() {
 
         <div className="flex items-center gap-5">
 
-          {/* Resume */}
-
-          <a
-            href="/Resume.pdf"
-            download
-            className="items-center hidden gap-2 px-5 py-2 font-semibold text-white transition rounded-lg md:flex bg-cyan-500 hover:bg-cyan-600"
-          >
-            <FaDownload />
-            Resume
-          </a>
-
-          {/* Theme */}
+          {/* Theme Button */}
 
           <button
             onClick={toggleTheme}
             className="text-2xl duration-500 text-cyan-400 hover:rotate-180"
+            aria-label="Toggle theme"
           >
             {theme === "dark" ? <FaSun /> : <FaMoon />}
           </button>
 
-          {/* Mobile Menu */}
+          {/* Mobile Menu Button */}
 
           <button
             className="text-3xl lg:hidden text-cyan-400"
             onClick={() => setMenuOpen(!menuOpen)}
+            aria-label="Toggle menu"
           >
             {menuOpen ? <FaTimes /> : <FaBars />}
           </button>
 
         </div>
+
       </div>
 
       {/* ================= MOBILE MENU ================= */}
@@ -139,18 +129,6 @@ function Navbar() {
             ))}
 
           </ul>
-
-          <div className="flex justify-center pb-6">
-
-            <a
-              href="/Resume.pdf"
-              download
-              className="px-6 py-3 font-semibold text-white rounded-lg bg-cyan-500 hover:bg-cyan-600"
-            >
-              Download Resume
-            </a>
-
-          </div>
 
         </div>
       </div>

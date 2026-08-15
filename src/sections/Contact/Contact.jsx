@@ -76,7 +76,7 @@ function Contact() {
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="p-8 bg-gray-100 border border-gray-300 shadow-xl  rounded-3xl dark:bg-slate-800 dark:border-slate-700"
+            className="p-8 bg-gray-100 border border-gray-300 shadow-xl rounded-3xl dark:bg-slate-800 dark:border-slate-700"
           >
 
             <h3 className="mb-6 text-3xl font-bold text-gray-900 dark:text-white">
@@ -98,7 +98,7 @@ function Contact() {
 
               <div className="flex items-center gap-4 text-gray-700 dark:text-gray-300">
                 <FaPhone className="text-xl text-cyan-400" />
-                <span>+91 9176491263</span>
+                <span>Mail me to contact</span>
               </div>
 
               <a
@@ -113,7 +113,7 @@ function Contact() {
 
               <a
                 href="https://www.linkedin.com/in/naveen-kumar-1b78b8374"
-                target="_blank"
+                target="Self"
                 rel="noreferrer"
                 className="flex items-center gap-4 text-gray-700 transition dark:text-gray-300 hover:text-cyan-400"
               >
@@ -133,7 +133,7 @@ function Contact() {
             initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="p-8 space-y-6 bg-gray-100 border border-gray-300 shadow-xl  rounded-3xl dark:bg-slate-800 dark:border-slate-700"
+            className="p-8 space-y-6 bg-gray-100 border border-gray-300 shadow-xl rounded-3xl dark:bg-slate-800 dark:border-slate-700"
           >
 
             <input
@@ -141,7 +141,7 @@ function Contact() {
               name="from_name"
               placeholder="Your Name"
               required
-              className="w-full p-4 text-gray-900 transition bg-white border border-gray-300 outline-none  rounded-xl dark:bg-slate-900 dark:text-white dark:border-slate-700 focus:border-cyan-400"
+              className="w-full p-4 text-gray-900 transition bg-white border border-gray-300 outline-none rounded-xl dark:bg-slate-900 dark:text-white dark:border-slate-700 focus:border-cyan-400"
             />
 
             <input
@@ -149,7 +149,7 @@ function Contact() {
               name="from_email"
               placeholder="Your Email"
               required
-              className="w-full p-4 text-gray-900 transition bg-white border border-gray-300 outline-none  rounded-xl dark:bg-slate-900 dark:text-white dark:border-slate-700 focus:border-cyan-400"
+              className="w-full p-4 text-gray-900 transition bg-white border border-gray-300 outline-none rounded-xl dark:bg-slate-900 dark:text-white dark:border-slate-700 focus:border-cyan-400"
             />
 
             <textarea
@@ -157,13 +157,13 @@ function Contact() {
               rows="6"
               placeholder="Your Message"
               required
-              className="w-full p-4 text-gray-900 transition bg-white border border-gray-300 outline-none resize-none  rounded-xl dark:bg-slate-900 dark:text-white dark:border-slate-700 focus:border-cyan-400"
+              className="w-full p-4 text-gray-900 transition bg-white border border-gray-300 outline-none resize-none rounded-xl dark:bg-slate-900 dark:text-white dark:border-slate-700 focus:border-cyan-400"
             />
 
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-4 font-bold text-white transition duration-300  rounded-xl bg-cyan-500 hover:bg-cyan-600 hover:scale-105"
+              className="w-full py-4 font-bold text-white transition duration-300 rounded-xl bg-cyan-500 hover:bg-cyan-600 hover:scale-105"
             >
               {loading ? "Sending..." : "Send Message"}
             </button>
