@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
 
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./sections/Hero/Hero";
@@ -10,8 +11,10 @@ import Projects from "./sections/Projects/Projects";
 import Footer from "./sections/Footer/Footer";
 import Loader from "./components/Loader/Loader";
 import ScrollProgress from "./components/ScrollProgress/ScrollProgress";
+
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+
 import Certifications from "./sections/Certifications/Certifications";
 
 function App() {
@@ -25,38 +28,48 @@ function App() {
     return () => clearTimeout(timer);
   }, []);
 
-  if (loading) {
-    return <Loader />;
-  }
-
   return (
-    <>
-    <ScrollProgress />
+    <AnimatePresence mode="wait">
+      {loading ? (
+        <Loader key="loader" />
+      ) : (
+        <motion.div
+          key="portfolio"
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: 0.7,
+            ease: "easeOut",
+          }}
+        >
+          <ScrollProgress />
 
-    <Navbar />
+          <Navbar />
 
-    <Hero />
+          <Hero />
 
-    <About />
+          <About />
 
-    <Experience />
+          <Experience />
 
-    <Skills />
+          <Skills />
 
-    <Certifications />
+          <Certifications />
 
-    <Projects />
+          <Projects />
 
-    <Contact />
+          <Contact />
 
-    <Footer />
+          <Footer />
 
-    <ToastContainer
-      position="top-right"
-      autoClose={3000}
-    />
-  </>
-);
+          <ToastContainer
+            position="top-right"
+            autoClose={3000}
+          />
+        </motion.div>
+      )}
+    </AnimatePresence>
+  );
 }
 
 export default App;
